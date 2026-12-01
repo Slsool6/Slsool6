@@ -1,7 +1,7 @@
 ## Hi there 👋
 
 <!--
-**Slsool6/Slsool6** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Slsool6/Slsool6.github.io** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
 
